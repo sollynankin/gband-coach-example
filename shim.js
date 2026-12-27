@@ -31,6 +31,8 @@
       kept.set(path, b)
       return reply(200, b, '"example"')
     }
+    // Looks at the mailbox, which a page makes by itself: there is none, and nothing is new.
+    if (method === 'POST' && /^\/coaching\/(exchange|more\/chat\/look)$/.test(path)) return reply(200, { changed: false, reached: true })
     const a = await file(method + ' ' + path + ' ' + (init.body ?? ''))
     return a ? reply(a.s, a.b, a.e) : reply(409, { error: { code: 'example', message: 'This is an example page, so this is not saved.' } })
   }
