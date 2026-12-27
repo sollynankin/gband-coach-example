@@ -1,0 +1,7 @@
+The moving figure: the body of MakeHuman (base mesh, shapes and weights), changed for G Band.
+
+Creative Commons CC0 1.0 Universal: dedicated to the public domain, for any purpose, commercial use included.
+https://creativecommons.org/publicdomain/zero/1.0/
+Source: http://www.makehumancommunity.org, as published in data/mpfb2 of the Python package anny 0.6.2.
+
+The muscles on it are those of the body figure: see body.txt.
