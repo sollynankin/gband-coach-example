@@ -1,1 +1,0 @@
-import{K as e,W as t}from"./index-BLdzaXii.js";import{Moving as n}from"./Moving-CvHOxud0.js";import{n as r}from"./figures-BWEQbI__.js";var i=e(),a=t();function o({name:e,muscles:t}){let o=r(e),s=i.useMemo(()=>o&&{move:o,does:t,helps:[]},[o,t]);return s&&a.jsx(n,{shown:s,name:e})}export{o as default};
